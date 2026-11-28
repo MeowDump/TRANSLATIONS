@@ -8,7 +8,7 @@
     "link": "https://github.com/LQ2002",
     "avatar": "https://github.com/LQ2002.png"
   },
-    {
+  {
     "name": "Chiya",
     "role": "Translator",
     "languages": [
@@ -34,6 +34,15 @@
     ],
     "link": "https://github.com/LeojGH",
     "avatar": "https://avatars.githubusercontent.com/u/84208864?v=4"
+  },
+  {
+    "name": "nerdcuba",
+    "role": "Translator",
+    "languages": [
+      "es"
+    ],
+    "link": "https://github.com/nerdcuba",
+    "avatar": "https://github.com/nerdcuba.png"
   },
   {
     "name": "NadeXss",
