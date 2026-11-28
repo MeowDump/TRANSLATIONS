@@ -1,6 +1,7 @@
 window.i18nDict = window.i18nDict || {};
 window.i18nDict.es = {
   /* Main Page */
+  "Integrity Box": "Integrity Box",
   "Open System Overview": "Abrir resumen del sistema",
   "System Overview": "Resumen del sistema",
   "Expand integrity status": "Ampliar estado de integridad",
@@ -44,7 +45,8 @@ window.i18nDict.es = {
   "Reset": "Restablecer",
 
   "Reset UI settings?": "¿Restablecer la configuración de la interfaz?",
-  "All interface settings will be restored to their default values.": "Todas las configuraciones de la interfaz se restaurarán a sus valores predeterminados.",  "UI Layout": "Diseño de la Interfaz",
+  "All interface settings will be restored to their default values.": "Todas las configuraciones de la interfaz se restaurarán a sus valores predeterminados.",
+  "UI Layout": "Diseño de la interfaz",
   "Standard": "Estándar",
   "Enhanced": "Mejorado",
   "Edge swipe to back": "Deslizar Desde el Borde Para Volver Atrás",
@@ -143,6 +145,13 @@ window.i18nDict.es = {
   "Preferences": "Preferencias",
   "Language": "Idioma",
   "Change app language": "Cambiar lenguaje de la aplicación",
+  "English": "English",
+  "简体中文": "简体中文",
+  "Hinglish": "Hinglish",
+  "العربية": "العربية",
+  "Spanish": "Español",
+  "Bahasa Indonesia": "Bahasa Indonesia",
+  "Русский": "Русский",
 
   /* System Overview */
   "System Overview dashboard": "Información General del Sistema",
@@ -208,7 +217,7 @@ window.i18nDict.es = {
   "Opening configuration..": "Abrir configuración..",
   "All changes will be applied immediately": "Todos los cambios se aplicarán de inmediato",
   "These will be applied till reboot": "Estos cambios se mantendrán hasta que se reinicie el sistema",
-  "Reboot to apply changes": "Reinicia para aplicar los cambios",
+  "Reboot to apply changes": "Reinicie para aplicar los cambios",
   "Keybox has been updated": "Caja de llaves ha sido actualizado",
   "These requires Reboot / Action": "Esto requiere Reinicio / Acción",
   "Good Luck old friend": "Buena suerte, viejo amigo",
@@ -256,6 +265,7 @@ window.i18nDict.es = {
   /* Verified Boot Hash */
   "Verified Boot Hash": "Hash de Arranque verificado",
   "Only A–Z and 0–9, no labels, no spaces": "Solo A-Z y 0-9, sin etiquetas ni espacios",
+  "E.g. F99B5EA989109F1E4702BD3": "Ej.: F99B5EA989109F1E4702BD3",
   "Apply": "Aplicar",
   "Reset": "Restablecer",
   "Reboot": "Reiniciar",
@@ -272,8 +282,8 @@ window.i18nDict.es = {
   "Boot hash applied": "Hash de arranque aplicado",
   "Boot hash removed": "Hash de arranque removido",
   "Rebooting…": "Reiniciando…",
-  "No exec bridge": "No exec bridge",
-  "shell error": "shell error",
+  "No exec bridge": "Sin puente de ejecución",
+  "shell error": "error de shell",
 
   /* Developer Mode */
   "Developer Mode": "Modo Desarrollador",
@@ -290,6 +300,8 @@ window.i18nDict.es = {
   "Customize ZN": "Personalizar ZN",
   "Extract boot.img": "Extraer boot.img",
   "Inject HMA-OOS config": "Injectar la configuración de HMA-OOS",
+
+  /* Help */
   "What does this do?": "¿Qué hace esto?",
 
   /* Help - Core Settings */
@@ -329,7 +341,7 @@ window.i18nDict.es = {
   "Meow Downloader": "Meow Downloader",
   "Output: /sdcard/Download/IntegrityModules": "Salida: /sdcard/Download/IntegrityModules",
   "Select All": "Seleccionar Todo",
-  "Clear All": "Borrar todo",
+  "Clear All": "Desmarcar todo",
   "Download Selected": "Descargar lo seleccionado",
   "Download Progress": "Progreso de la descarga",
   "Modules": "Módulos",
@@ -357,6 +369,30 @@ window.i18nDict.es = {
   "Finished:": "Finalizado:",
   "done": "Terminado",
   "failed": "falló",
+
+  /* Download Items */
+  "Zygisk Next": "Zygisk Next",
+  "Meow Zygisk": "Meow Zygisk",
+  "TEE Simulator": "TEE Simulator",
+  "TrickyStore OOS": "TrickyStore OOS",
+  "HMA-OSS": "HMA-OSS",
+  "NoHello": "NoHello",
+  "SeLinuxHook": "SeLinuxHook",
+  "HMA OOS Config": "Configuración de HMA OOS",
+  "KeyAttestation": "KeyAttestation",
+  "UpdateLocker": "UpdateLocker",
+  "Reverse Pixelify": "Reverse Pixelify",
+  "KSU WebUI": "KSU WebUI",
+  "CorePatch": "CorePatch",
+  "Thor": "Thor",
+  "MeowAssistant": "MeowAssistant",
+  "AndroidFaker": "AndroidFaker",
+
+  /* Download Types */
+  "zip": "zip",
+  "apk": "apk",
+  "json": "json",
+  "kpm": "kpm",
   
   /* Control Centre */
   "Control Centre": "Centro de control",
@@ -373,7 +409,7 @@ window.i18nDict.es = {
 
   /* Reboot Flags */
   "Hide Lineage": "Ocultar Lineage",
-  "Nuke Lineage": "Nuke Lineage",
+  "Nuke Lineage": "Eliminar rastros de Lineage",
   "Hide Custom ROM": "Ocultar ROM personalizada",
   "Spoof Lineage Props": "Suplantación Lineage Props",
   "Debug Fingerprint": "Depuración Huella",
@@ -424,7 +460,7 @@ window.i18nDict.es = {
   /* General */
   "Update OMK build": "Actualizar la compilación de OMK",
   "Skip TEEsim": "Omitir TEEsim",
-  "DNS Poisoning:": "DNS Poisoning:",
+  "DNS Poisoning:": "Envenenamiento DNS:",
   "No Redirect": "Sin redirección",
 
   /* General Descriptions */
@@ -437,9 +473,9 @@ window.i18nDict.es = {
   "Kernel (requires reboot)": "Kernel (requiere reinicio)",
   "Spoof Build Time": "Simular la fecha/hora de compilación",
   "Hide Custom Kernel": "Ocultar el kernel personalizado",
-  "No Gore": "No Gore",
+  "No Gore": "Sin contenido gore",
   "Made in China": "Hecho en China",
-  "No Telegram": "No Telegram",
+  "No Telegram": "Sin Telegram",
   "No Mention Tags": "Sin etiquetas de mención",
   "Spoof CMDline": "Suplantación CMDline",
   "Spoof Kernel": "Suplantación Kernel",
@@ -510,8 +546,8 @@ window.i18nDict.es = {
   "Action Flags": "Opciones de acción",
   "Kernel (requires reboot)": "Kernel (requiere reinicio)",
   "Flag:": "Opción:",
-  "Enabled": "Habilitado",
-  "Disabled": "Deshabilitado",
+  "Enabled": "Activado",
+  "Disabled": "Desactivado",
   
   /* Hide My Files */
   "Hide My Files": "Ocultar Mis Archivos",
@@ -557,6 +593,8 @@ window.i18nDict.es = {
   "Cannot select this item": "No se puede seleccionar este artículo",
   "Hide completed": "Ocultar completado",
   "Unhide completed!": "Mostrar completado!",
+
+  /* Dynamic Errors / Status */
   "Error": "Error",
   
   /* Keybox Loader */
@@ -581,6 +619,11 @@ window.i18nDict.es = {
   "Choose destination": "Elegir destino",
   "Cancel": "Cancelar",
 
+  /* Destinations */
+  "OH MY KEYMINT": "OH MY KEYMINT",
+  "TRICKY STORE / OOS / TEE SIMULATOR RS": "TRICKY STORE / OOS / TEE SIMULATOR RS",
+  "TEE SIMULATOR": "TEE SIMULATOR",
+
   /* Messages */
   "Success": "Éxito",
   "Keybox set to": "Caja de llaves configurada en",
@@ -591,10 +634,16 @@ window.i18nDict.es = {
   "Default Source": "Fuente Predeterminada",
   "Skip Integrity Box": "Omitir Caja de Integridad",
   "Unofficial Keybox Sources": "Fuentes no oficiales de Caja de claves",
-
-  /* Actions */
   "Download": "Descargar",
   "Checking flags...": "Comprobando opciones...",
+  "IntegrityBox © 2026": "IntegrityBox © 2026",
+
+  /* Sources */
+  "YuriKey": "YuriKey",
+  "TSupport": "TSupport",
+  "Specter": "Specter",
+  "Tricky Addon": "Tricky Addon",
+  "Always Strong": "Always Strong",
 
   /* Status */
   "Active:": "Activo:",
@@ -603,8 +652,7 @@ window.i18nDict.es = {
   "key.sh completed": "key.sh completada",
   "key.sh failed": "key.sh falló",
 
-  /* Toasts */
-  "KSU API unavailable": "La API de KSU no está disponible",
+  /* Actions */
   "Source disabled": "Fuente desactivada",
   "Source enabled": "Fuente activada",
   "Failed to enable source": "Falló en activar la fuente",
@@ -612,8 +660,12 @@ window.i18nDict.es = {
   "Default source enabled": "Fuente predeterminada activada",
   "key.sh executed": "key.sh ejecutado",
 
-  /* Help Center */
+  /* Errors */
+  "KSU API unavailable": "La API de KSU no está disponible",
+
+  /* Help */
   "What does this do?": "¿Qué hace esto?",
+  "Keybox Source": "Fuente de Caja de Llaves",
   "Source Selection": "Selección de Fuentes",
   "Each download session allows you to choose only one keybox source. Using multiple sources at the same time isn’t supported because the files could conflict with one another": "En cada sesión de descarga solo puedes elegir una fuente de Keybox. No es posible utilizar varias fuentes al mismo tiempo, ya que los archivos podrían entrar en conflicto entre sí.",
   "Skip Integrity Box toggle": "Omitir interruptor de Caja de Llaves",
@@ -623,12 +675,14 @@ window.i18nDict.es = {
   
   /* AutoPilot Manager */
   "AutoPilot Manager": "Piloto Automatico",
+
+  /* System Status */
   "System Status": "Estado del Sistema",
   "Automation Service": "Servicio de Automatización",
   "Checking...": "Comprobando...",
   "Active and running": "Activo y ejecutándose",
   "Disabled": "Desactivado",
-  "Daemon Heartbeat": "Daemon Heartbeat",
+  "Daemon Heartbeat": "Latido del daemon",
   "Last GitHub Check": "Última Comprobación de GitHub",
   "Emergency Level": "Nivel de Emergencia",
   "Master Control": "Control Maestro",
@@ -712,7 +766,7 @@ window.i18nDict.es = {
   "Deselect All": "Deseleccionar Todo",
   "Filter by app name...": "Filtrar por nombre de aplicación...",
   "Loading apps...": "Cargando aplicaciones...",
-  "No apps match your search": "No hay ninguna aplicación que coincida con tu búsqueda",
+  "No apps match your search": "Ninguna aplicación coincide con la búsqueda",
 
   /* Locked State */
   "Feature Unavailable": "Función No Disponible",
@@ -812,6 +866,9 @@ window.i18nDict.es = {
   "Change IntegrityBox profile first": "Cambia primero el perfil de la Caja de Integridad",
   "Change your current profile brother": "Bro, cambia el perfil",
   "Check KSU availability": "Comprobar la disponibilidad de KSU",
+
+  /* Footer */
+  "IntegrityBox": "IntegrityBox",
   "2026": "2026",
   
   /* IntegrityBox Profile */
@@ -819,7 +876,7 @@ window.i18nDict.es = {
   "Play Integrity Profile": " Perfil de Integridad de Play",
 
   /* Notes */
-  "Notes": "Notes",
+  "Notes": "Notas",
   "You can pass play integrity on ROM signed with test-key using IntegrityBox": "Puedes verificar la integridad de la ROM firmada con la clave de prueba utilizando la Caja de Integridad",
   "Profile switching has a 30s cooldown": "El cambio de perfil tiene un tiempo de recarga de 30 segundos.",
   "GMS & Play Store will restart automatically": "GMS y Play Store se reiniciarán automáticamente",
@@ -855,7 +912,7 @@ window.i18nDict.es = {
   "Clearing app data...": "Borrar los datos de la aplicación...",
 
   /* Toasts */
-  "Please wait before switching again": "Por favor, espera antes de volver a cambiar",
+  "Please wait before switching again": "Espere antes de volver a cambiar",
   "Applying": "Aplicando",
   "profile...": "perfil...",
   "profile activated": "perfil activated",
@@ -877,7 +934,7 @@ window.i18nDict.es = {
   "Clear All": "Desmarcar todo",
   "Duck Props": "Propiedades Duck",
   "Duck Props ON": "Propiedades Duck encendidas",
-  "Hook Props": "Propiedades Interceptadas",
+  "Hook Props": "Interceptar Propiedades",
   "Hook Props ON": "Propiedades Interceptadas encendidas",
   "Apply": "Aplicar",
 
@@ -900,8 +957,114 @@ window.i18nDict.es = {
   "USB Debug Block": "Bloquear depuración USB",
   "MTP Only Mode": "Modo solo MTP",
   "ADB Root Off": "Apagar Root ADB",
+  "Secure Mode": "Modo seguro",
   "Debug Off": "Apagar Depuración",
   "Dev Options Off": "Apagar opciones Dev",
+  "Global Settings": "Ajustes globales",
+  "Verified Boot": "Arranque verificado",
+  "Flash Locked": "Flasheo bloqueado",
+  "VBMeta Locked": "VBMeta bloqueado",
+  "SecureBoot": "SecureBoot",
+  "Warranty Valid": "Garantía válida",
+  "User Build": "Compilación de usuario",
+  "OEM Lock": "Bloqueo OEM",
+  "No Emulator": "Sin emulador",
+  "Nuke Trash": "Eliminar basura",
+
+  /* Duck Detector Props */
+  "ADB Secure": "ADB seguro",
+  "Verified Boot State": "Estado del arranque verificado",
+  "Verity Mode": "Modo Verity",
+  "Build Tags": "Etiquetas de compilación",
+  "Build Type": "Tipo de compilación",
+
+  /* Delete Props */
+  "Lineage Device": "Dispositivo Lineage",
+  "crDroid Device": "Dispositivo crDroid",
+  "Build Flavor": "Variante de compilación",
+  "Custom Device": "Dispositivo personalizado",
+  "Elite Version": "Versión Elite",
+  "Xiaomi Dev ID": "ID de desarrollador Xiaomi",
+  "Mod Version": "Versión del mod",
+  "Elite Time": "Hora Elite",
+  "Elite Keybox": "Keybox Elite",
+  "Elite PIF": "PIF Elite",
+  "Elite Vending": "Vending Elite",
+  "Elite Pixel": "Pixel Elite",
+  "Elite Photos": "Fotos Elite",
+  "Elite Games": "Juegos Elite",
+  "Elite Snapchat": "Snapchat Elite",
+  "Elite Recent": "Recientes Elite",
+  "Elite Recent All": "Todos los recientes Elite",
+  "Elite Spoof": "Suplantación Elite",
+  "Pixel Device": "Dispositivo de Pixel",
+  "Pixel Version": "Versión de Pixel",
+  "Pixel Build": "Compilación de Pixel",
+  "Pixel Release": "Lanzamiento de Pixel",
+  "Pixel Legal": "Información legal de Pixel",
+  "Evolution Device": "Dispositivo de Evolution",
+  "Evolution Build": "Compilación de Evolution",
+  "Evolution Display": "Pantalla de Evolution",
+  "Evolution Version": "Versión de Evolution",
+  "Evolution Legal": "Información legal de Evolution",
+  "Lineage SDK": "Lineage SDK",
+  "Lineage Rev": "Revisión de Lineage",
+  "Rising Popup": "Ventana emergente de Rising",
+  "Rising Chipset": "Chipset de Rising",
+  "Rising Maintainer": "Mantenedor de Rising",
+  "Rising Code": "Código de Rising",
+  "Rising Package": "Paquete de Rising",
+  "Rising Release": "Lanzamiento de Rising",
+  "Rising Version": "Versión de Rising",
+  "Rising Build": "Compilación de Rising",
+  "Rising Display": "Pantalla de Rising",
+  "Rising Codename": "Nombre en clave de Rising",
+  "Rising Device": "Dispositivo de Rising",
+  "Rising Storage": "Almacenamiento de Rising",
+  "Rising RAM": "RAM de Rising",
+  "Rising Battery": "Batería de Rising",
+  "Rising Resolution": "Resolución de Rising",
+  "Lineage Version": "Versión de Lineage",
+  "Lineage Display": "Pantalla de Lineage",
+  "Lineage Build": "Compilación de Lineage",
+  "Lineage Release": "Lanzamiento de Lineage",
+  "Lineage Legal": "Información legal de Lineage",
+  "Infinity Device": "Dispositivo de Infinity",
+  "Infinity SoC": "SoC de Infinity",
+  "Infinity Battery": "Batería de Infinity",
+  "Infinity Display": "Pantalla de Infinity",
+  "Infinity Camera": "Cámara de Infinity",
+  "Infinity Android": "Android de Infinity",
+  "Infinity Build": "Compilación de Infinity",
+  "Infinity Status": "Estado de Infinity",
+  "Infinity Date": "Fecha de Infinity",
+  "Infinity Type": "Tipo de Infinity",
+  "Infinity Fingerprint": "Huella (fingerprint) de Infinity",
+  "Infinity Version": "Versión de Infinity",
+  "Infinity Maintainer": "Mantenedor de Infinity",
+  "Havoc Variant": "Variante de Havoc",
+  "Havoc Device": "Dispositivo de Havoc",
+  "Havoc Date": "Fecha de Havoc",
+  "Havoc Build": "Compilación de Havoc",
+  "Havoc Fingerprint": "Huella (fingerprint) de Havoc",
+  "Havoc Release": "Lanzamiento de Havoc",
+  "Havoc Version": "Versión de Havoc",
+  "Havoc Security": "Seguridad de Havoc",
+  "Derpfest Device": "Dispositivo de Derpfest",
+  "Derpfest Date": "Fecha de Derpfest",
+  "Derpfest Build": "Compilación de Derpfest",
+  "Derpfest Variant": "Variante de Derpfest",
+  "Derpfest Display": "Pantalla de Derpfest",
+  "Derpfest Release": "Lanzamiento de Derpfest",
+  "Derpfest Version": "Versión de Derpfest",
+  "Derpfest Legal": "Información legal de Derpfest",
+  "Axion Device": "Dispositivo de Axion",
+  "Axion Version": "Versión de Axion",
+  "Axion Display": "Pantalla de Axion",
+  "Axion Build": "Compilación de Axion",
+  "Axion Release": "Lanzamiento de Axion",
+  "Axion Maintainer": "Mantenedor de Axion",
+  "Axion Processor": "Procesador de Axion",
 
   /* Dynamic / Scan Messages */
   "Duck Props skipped": "Omitir Propiedades Duck",
@@ -950,7 +1113,7 @@ window.i18nDict.es = {
   "=== EXECUTION STARTED ===": "=== EJECUCIÓN INICIADA ===",
   "OK": "OK",
   "Failed": "Fallido",
-  "(N/A)": "(N/A)",
+  "(N/A)": "(N/D)",
   "Delete": "Eliminar",
   "Deleted": "Eliminado",
   "Compacting prop database...": "Compactando la base de datos de propiedades...",
@@ -979,7 +1142,7 @@ window.i18nDict.es = {
   /* Repair Mode */
   "Repair Mode": "Modo Reparación",
   "powered by IntegrityBox": "desarrollado por IntegrityBox",
-  "Info": "Info",
+  "Info": "Información",
   "%": "%",
   "Click Me": "Clickeame",
 
@@ -1015,6 +1178,9 @@ window.i18nDict.es = {
   "Failed to open link": "Falló al abrir el link",
   "Exported to /sdcard/report.json": "Exportado en /sdcard/report.json",
   "Failed to export": "Falló al exportar",
+
+  /* Footer */
+  "IntegrityBox • 2026": "IntegrityBox • 2026",
   
   /* GMS Spoofing Manager */
   "GMS Spoofing Manager": "Administrador de Suplantacion GMS",
@@ -1083,6 +1249,7 @@ window.i18nDict.es = {
   
   /* Bootloader Spoofer */
   "Bootloader Spoofer": "Suplantacion de Bootloader",
+  "Powered by Integrity Box": "Desarrollado por Integrity Box",
 
   /* Search & Stats */
   "Search packages...": "Buscar paquetes...",
@@ -1133,5 +1300,4 @@ window.i18nDict.es = {
   "Backup failed: ": "Error en la copia de seguridad: ",
   "Restored ${lines.length} apps from backup": "Se restauraron ${lines.length} aplicaciones desde la copia de seguridad",
   "No backup found. Tap Backup first.": "No se encontró ninguna copia de seguridad. Toque primero en Copia de seguridad.",
-  
 };
